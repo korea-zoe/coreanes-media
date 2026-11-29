@@ -1,46 +1,16 @@
 {
- "at": "2026-11-28T01:06:31+00:00",
+ "at": "2026-11-29T01:06:15+00:00",
  "apply": true,
  "days": 30,
- "last_ready": "2026-12-27",
+ "last_ready": "2026-12-28",
  "rows": [
-  {
-   "date": "2026-11-27",
-   "slot": "am",
-   "label": "Palavras 15 겨울 간식 1/2",
-   "key": "palavras_015",
-   "at": "2026-11-27T15:30:00Z",
-   "status": "지남"
-  },
-  {
-   "date": "2026-11-27",
-   "slot": "pm",
-   "label": "Palavras 15 겨울 간식 2/2",
-   "key": "palavras_015_2",
-   "at": "2026-11-28T00:00:00Z",
-   "status": "지남"
-  },
   {
    "date": "2026-11-28",
    "slot": "am",
    "label": "Palavras 16 교통 1/2",
    "key": "palavras_016",
    "at": "2026-11-28T15:30:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-5e7c68fb.jpg",
-    "02-b99acccb.jpg",
-    "03-d6389ff6.jpg",
-    "04-4c08aafa.jpg",
-    "05-bf59a42d.jpg",
-    "06-c473738d.jpg",
-    "07-29b4f097.jpg",
-    "08-d42deb86.jpg"
-   ],
-   "fp_same": true,
-   "wp": 2942
+   "status": "지남"
   },
   {
    "date": "2026-11-28",
@@ -48,21 +18,7 @@
    "label": "Palavras 16 교통 2/2",
    "key": "palavras_016_2",
    "at": "2026-11-29T00:00:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-51129c49.jpg",
-    "02-06ec3c1e.jpg",
-    "03-81f6203e.jpg",
-    "04-066a4651.jpg",
-    "05-699365de.jpg",
-    "06-fee7ab0e.jpg",
-    "07-7af00ba8.jpg",
-    "08-5781e769.jpg"
-   ],
-   "fp_same": true,
-   "wp": "—"
+   "status": "지남"
   },
   {
    "date": "2026-11-29",
@@ -1305,8 +1261,8 @@
    "key": "palavras_rev07",
    "at": "2026-12-27T15:30:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-1c7c64f5.jpg",
     "02-49001700.jpg",
@@ -1317,6 +1273,7 @@
     "07-8ced876d.jpg",
     "08-6c0bdfa5.jpg"
    ],
+   "fp_same": true,
    "wp": "—"
   },
   {
@@ -1326,8 +1283,8 @@
    "key": "palavras_rev07_2",
    "at": "2026-12-28T00:00:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-b73f8bba.jpg",
     "02-39352fa5.jpg",
@@ -1337,6 +1294,49 @@
     "06-f635fd65.jpg",
     "07-ae190966.jpg",
     "08-59629cf4.jpg"
+   ],
+   "fp_same": true,
+   "wp": "—"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "am",
+   "label": "Palavras 116 겨울 스포츠 1/2",
+   "key": "palavras_116",
+   "at": "2026-12-28T15:30:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-2efbdf5c.jpg",
+    "02-34ee2488.jpg",
+    "03-8b0593d9.jpg",
+    "04-9a1d20f7.jpg",
+    "05-5edea2ab.jpg",
+    "06-afa7c847.jpg",
+    "07-1b1b4a82.jpg",
+    "08-fb183222.jpg"
+   ],
+   "wp": 3801
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "pm",
+   "label": "Palavras 116 겨울 스포츠 2/2",
+   "key": "palavras_116_2",
+   "at": "2026-12-29T00:00:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-5a3bc36f.jpg",
+    "02-bd70d60d.jpg",
+    "03-77481863.jpg",
+    "04-fc731bf6.jpg",
+    "05-b3292d41.jpg",
+    "06-e4dcdc1b.jpg",
+    "07-baaa66a6.jpg",
+    "08-43016c49.jpg"
    ],
    "wp": "—"
   }
