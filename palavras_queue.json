@@ -1,46 +1,16 @@
 {
- "at": "2026-12-03T01:06:55+00:00",
+ "at": "2026-12-04T01:07:07+00:00",
  "apply": true,
  "days": 30,
- "last_ready": "2027-01-01",
+ "last_ready": "2027-01-02",
  "rows": [
-  {
-   "date": "2026-12-02",
-   "slot": "am",
-   "label": "Palavras 19 날씨 1/2",
-   "key": "palavras_019",
-   "at": "2026-12-02T15:30:00Z",
-   "status": "지남"
-  },
-  {
-   "date": "2026-12-02",
-   "slot": "pm",
-   "label": "Palavras 19 날씨 2/2",
-   "key": "palavras_019_2",
-   "at": "2026-12-03T00:00:00Z",
-   "status": "지남"
-  },
   {
    "date": "2026-12-03",
    "slot": "am",
    "label": "Palavras 20 몸 1/2",
    "key": "palavras_020",
    "at": "2026-12-03T15:30:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-2ca9f2cc.jpg",
-    "02-bbdd2910.jpg",
-    "03-45db221c.jpg",
-    "04-a64693c6.jpg",
-    "05-f938d180.jpg",
-    "06-f58dfe4d.jpg",
-    "07-1ab9b70a.jpg",
-    "08-722abb59.jpg"
-   ],
-   "fp_same": true,
-   "wp": 3074
+   "status": "지남"
   },
   {
    "date": "2026-12-03",
@@ -48,21 +18,7 @@
    "label": "Palavras 20 몸 2/2",
    "key": "palavras_020_2",
    "at": "2026-12-04T00:00:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-a6cad411.jpg",
-    "02-3ba6c4af.jpg",
-    "03-0b5f3ec4.jpg",
-    "04-96941219.jpg",
-    "05-11abffaf.jpg",
-    "06-ca8b193e.jpg",
-    "07-befcdd0a.jpg",
-    "08-e822bc30.jpg"
-   ],
-   "fp_same": true,
-   "wp": "—"
+   "status": "지남"
   },
   {
    "date": "2026-12-04",
@@ -1305,8 +1261,8 @@
    "key": "palavras_040",
    "at": "2027-01-01T15:30:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-65fa1b9e.jpg",
     "02-63faace4.jpg",
@@ -1317,6 +1273,7 @@
     "07-c46d207d.jpg",
     "08-5e459c63.jpg"
    ],
+   "fp_same": true,
    "wp": 3933
   },
   {
@@ -1326,8 +1283,8 @@
    "key": "palavras_040_2",
    "at": "2027-01-02T00:00:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-1fc362c8.jpg",
     "02-3a5271e5.jpg",
@@ -1337,6 +1294,49 @@
     "06-dd191046.jpg",
     "07-ef535c5d.jpg",
     "08-2bbefdc1.jpg"
+   ],
+   "fp_same": true,
+   "wp": "—"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "am",
+   "label": "Palavras 45 해변 1/2",
+   "key": "palavras_045",
+   "at": "2027-01-02T15:30:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-f4df71f8.jpg",
+    "02-94047f0e.jpg",
+    "03-d29050e7.jpg",
+    "04-ee998c4e.jpg",
+    "05-29b3dec8.jpg",
+    "06-1c76d462.jpg",
+    "07-fc09c40a.jpg",
+    "08-336f6ee5.jpg"
+   ],
+   "wp": 3966
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "pm",
+   "label": "Palavras 45 해변 2/2",
+   "key": "palavras_045_2",
+   "at": "2027-01-03T00:00:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-c46f21eb.jpg",
+    "02-4c1b9d46.jpg",
+    "03-cb112ad5.jpg",
+    "04-b47369c3.jpg",
+    "05-e06ac09c.jpg",
+    "06-08093dcd.jpg",
+    "07-3eb3f517.jpg",
+    "08-046d1190.jpg"
    ],
    "wp": "—"
   }
