@@ -1,46 +1,16 @@
 {
- "at": "2026-12-08T01:06:18+00:00",
+ "at": "2026-12-09T01:06:30+00:00",
  "apply": true,
  "days": 30,
- "last_ready": "2027-01-06",
+ "last_ready": "2027-01-07",
  "rows": [
-  {
-   "date": "2026-12-07",
-   "slot": "am",
-   "label": "Palavras 23 욕실 1/2",
-   "key": "palavras_023",
-   "at": "2026-12-07T15:30:00Z",
-   "status": "지남"
-  },
-  {
-   "date": "2026-12-07",
-   "slot": "pm",
-   "label": "Palavras 23 욕실 2/2",
-   "key": "palavras_023_2",
-   "at": "2026-12-08T00:00:00Z",
-   "status": "지남"
-  },
   {
    "date": "2026-12-08",
    "slot": "am",
    "label": "Palavras 24 전자기기 1/2",
    "key": "palavras_024",
    "at": "2026-12-08T15:30:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-0e0bd1e2.jpg",
-    "02-feb5c3c2.jpg",
-    "03-7a5b5a86.jpg",
-    "04-75c7763a.jpg",
-    "05-78f11122.jpg",
-    "06-7e30a2ef.jpg",
-    "07-8966b8a5.jpg",
-    "08-bb255e58.jpg"
-   ],
-   "fp_same": true,
-   "wp": 3206
+   "status": "지남"
   },
   {
    "date": "2026-12-08",
@@ -48,21 +18,7 @@
    "label": "Palavras 24 전자기기 2/2",
    "key": "palavras_024_2",
    "at": "2026-12-09T00:00:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-ac0f35ed.jpg",
-    "02-57200027.jpg",
-    "03-5b67ac4c.jpg",
-    "04-5eebf971.jpg",
-    "05-51d726a0.jpg",
-    "06-c9d9b73b.jpg",
-    "07-15e4ea31.jpg",
-    "08-597d1e0c.jpg"
-   ],
-   "fp_same": true,
-   "wp": "—"
+   "status": "지남"
   },
   {
    "date": "2026-12-09",
@@ -1305,8 +1261,8 @@
    "key": "palavras_048",
    "at": "2027-01-06T15:30:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-a56fd30a.jpg",
     "02-3ca7dc7e.jpg",
@@ -1317,6 +1273,7 @@
     "07-81cb087b.jpg",
     "08-a67eda92.jpg"
    ],
+   "fp_same": true,
    "wp": 4065
   },
   {
@@ -1326,8 +1283,8 @@
    "key": "palavras_048_2",
    "at": "2027-01-07T00:00:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-aa9f20e1.jpg",
     "02-764aae0a.jpg",
@@ -1337,6 +1294,49 @@
     "06-96e9cdba.jpg",
     "07-574dac1d.jpg",
     "08-df0431c5.jpg"
+   ],
+   "fp_same": true,
+   "wp": "—"
+  },
+  {
+   "date": "2027-01-07",
+   "slot": "am",
+   "label": "Palavras 49 약국과 병원 1/2",
+   "key": "palavras_049",
+   "at": "2027-01-07T15:30:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-24b39710.jpg",
+    "02-b66256fa.jpg",
+    "03-a0541f6b.jpg",
+    "04-7db06a2b.jpg",
+    "05-1713ba22.jpg",
+    "06-1e288bca.jpg",
+    "07-0a848231.jpg",
+    "08-977be13a.jpg"
+   ],
+   "wp": 4098
+  },
+  {
+   "date": "2027-01-07",
+   "slot": "pm",
+   "label": "Palavras 49 약국과 병원 2/2",
+   "key": "palavras_049_2",
+   "at": "2027-01-08T00:00:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-28afcd01.jpg",
+    "02-b20b0718.jpg",
+    "03-0d8c4878.jpg",
+    "04-82cb8f41.jpg",
+    "05-669389a8.jpg",
+    "06-418dfb23.jpg",
+    "07-6a4aad67.jpg",
+    "08-043cf1ad.jpg"
    ],
    "wp": "—"
   }
