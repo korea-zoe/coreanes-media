@@ -1,46 +1,16 @@
 {
- "at": "2026-12-12T01:06:29+00:00",
+ "at": "2026-12-13T01:06:24+00:00",
  "apply": true,
  "days": 30,
- "last_ready": "2027-01-10",
+ "last_ready": "2027-01-11",
  "rows": [
-  {
-   "date": "2026-12-11",
-   "slot": "am",
-   "label": "Palavras 27 자연 1/2",
-   "key": "palavras_027",
-   "at": "2026-12-11T15:30:00Z",
-   "status": "지남"
-  },
-  {
-   "date": "2026-12-11",
-   "slot": "pm",
-   "label": "Palavras 27 자연 2/2",
-   "key": "palavras_027_2",
-   "at": "2026-12-12T00:00:00Z",
-   "status": "지남"
-  },
   {
    "date": "2026-12-12",
    "slot": "am",
    "label": "Palavras 28 운동 1/2",
    "key": "palavras_028",
    "at": "2026-12-12T15:30:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-f877ba51.jpg",
-    "02-f1876123.jpg",
-    "03-7b4d48f2.jpg",
-    "04-212090cf.jpg",
-    "05-2137141c.jpg",
-    "06-832dd240.jpg",
-    "07-0d3dd8b8.jpg",
-    "08-f10f888e.jpg"
-   ],
-   "fp_same": true,
-   "wp": 3338
+   "status": "지남"
   },
   {
    "date": "2026-12-12",
@@ -48,21 +18,7 @@
    "label": "Palavras 28 운동 2/2",
    "key": "palavras_028_2",
    "at": "2026-12-13T00:00:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-003dadf1.jpg",
-    "02-018b358c.jpg",
-    "03-e969f7fa.jpg",
-    "04-fd084c4f.jpg",
-    "05-e14d5787.jpg",
-    "06-7d7edd6e.jpg",
-    "07-efc8d7fb.jpg",
-    "08-126d3f77.jpg"
-   ],
-   "fp_same": true,
-   "wp": "—"
+   "status": "지남"
   },
   {
    "date": "2026-12-13",
@@ -1305,8 +1261,8 @@
    "key": "palavras_rev09",
    "at": "2027-01-10T15:30:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-af26fa90.jpg",
     "02-1b2e232e.jpg",
@@ -1317,6 +1273,7 @@
     "07-4972b914.jpg",
     "08-58f0bf09.jpg"
    ],
+   "fp_same": true,
    "wp": "—"
   },
   {
@@ -1326,8 +1283,8 @@
    "key": "palavras_rev09_2",
    "at": "2027-01-11T00:00:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-567c0189.jpg",
     "02-88085ab6.jpg",
@@ -1337,6 +1294,49 @@
     "06-26c64364.jpg",
     "07-8601b43d.jpg",
     "08-1c72e401.jpg"
+   ],
+   "fp_same": true,
+   "wp": "—"
+  },
+  {
+   "date": "2027-01-11",
+   "slot": "am",
+   "label": "Palavras 52 방 1/2",
+   "key": "palavras_052",
+   "at": "2027-01-11T15:30:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-3752203e.jpg",
+    "02-56e30adb.jpg",
+    "03-dbde4979.jpg",
+    "04-833291a8.jpg",
+    "05-66244be7.jpg",
+    "06-81c76353.jpg",
+    "07-c2bbf436.jpg",
+    "08-6aafc017.jpg"
+   ],
+   "wp": 4197
+  },
+  {
+   "date": "2027-01-11",
+   "slot": "pm",
+   "label": "Palavras 52 방 2/2",
+   "key": "palavras_052_2",
+   "at": "2027-01-12T00:00:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-47080198.jpg",
+    "02-448b536d.jpg",
+    "03-b8184649.jpg",
+    "04-a4d5e20d.jpg",
+    "05-0f5508f7.jpg",
+    "06-b5e50b43.jpg",
+    "07-9c24b976.jpg",
+    "08-6af28219.jpg"
    ],
    "wp": "—"
   }
