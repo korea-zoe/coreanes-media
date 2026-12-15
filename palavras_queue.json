@@ -1,46 +1,16 @@
 {
- "at": "2026-12-14T01:06:21+00:00",
+ "at": "2026-12-15T01:06:29+00:00",
  "apply": true,
  "days": 30,
- "last_ready": "2027-01-12",
+ "last_ready": "2027-01-13",
  "rows": [
-  {
-   "date": "2026-12-13",
-   "slot": "am",
-   "label": "Palavras revisão 05 1/2",
-   "key": "palavras_rev05",
-   "at": "2026-12-13T15:30:00Z",
-   "status": "지남"
-  },
-  {
-   "date": "2026-12-13",
-   "slot": "pm",
-   "label": "Palavras revisão 05 2/2",
-   "key": "palavras_rev05_2",
-   "at": "2026-12-14T00:00:00Z",
-   "status": "지남"
-  },
   {
    "date": "2026-12-14",
    "slot": "am",
    "label": "Palavras 29 한강 피크닉 1/2",
    "key": "palavras_029",
    "at": "2026-12-14T15:30:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-e6a29c64.jpg",
-    "02-e188bb91.jpg",
-    "03-1eef9361.jpg",
-    "04-3d76f181.jpg",
-    "05-c9e50504.jpg",
-    "06-43dda1f8.jpg",
-    "07-8eb5d464.jpg",
-    "08-62d5fa65.jpg"
-   ],
-   "fp_same": true,
-   "wp": 3409
+   "status": "지남"
   },
   {
    "date": "2026-12-14",
@@ -48,21 +18,7 @@
    "label": "Palavras 29 한강 피크닉 2/2",
    "key": "palavras_029_2",
    "at": "2026-12-15T00:00:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-577e1851.jpg",
-    "02-015c2e95.jpg",
-    "03-2370fb40.jpg",
-    "04-142004e9.jpg",
-    "05-378948fc.jpg",
-    "06-2ecc80cf.jpg",
-    "07-04f28553.jpg",
-    "08-f6a50e8a.jpg"
-   ],
-   "fp_same": true,
-   "wp": "—"
+   "status": "지남"
   },
   {
    "date": "2026-12-15",
@@ -1305,8 +1261,8 @@
    "key": "palavras_053",
    "at": "2027-01-12T15:30:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-677ef0db.jpg",
     "02-09e7f93b.jpg",
@@ -1317,6 +1273,7 @@
     "07-4c63fc98.jpg",
     "08-c7c76531.jpg"
    ],
+   "fp_same": true,
    "wp": 4230
   },
   {
@@ -1326,8 +1283,8 @@
    "key": "palavras_053_2",
    "at": "2027-01-13T00:00:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-3c7197ac.jpg",
     "02-28b6efff.jpg",
@@ -1337,6 +1294,49 @@
     "06-17b01a3e.jpg",
     "07-4811551c.jpg",
     "08-e82bfcea.jpg"
+   ],
+   "fp_same": true,
+   "wp": "—"
+  },
+  {
+   "date": "2027-01-13",
+   "slot": "am",
+   "label": "Palavras 54 공구 1/2",
+   "key": "palavras_054",
+   "at": "2027-01-13T15:30:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-094272a7.jpg",
+    "02-9980dfb0.jpg",
+    "03-6c43321a.jpg",
+    "04-8f9b21f0.jpg",
+    "05-48295c2a.jpg",
+    "06-8a87b9cc.jpg",
+    "07-9f46afb2.jpg",
+    "08-ffd6e795.jpg"
+   ],
+   "wp": 4263
+  },
+  {
+   "date": "2027-01-13",
+   "slot": "pm",
+   "label": "Palavras 54 공구 2/2",
+   "key": "palavras_054_2",
+   "at": "2027-01-14T00:00:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-ffc3dff9.jpg",
+    "02-5dd51ad6.jpg",
+    "03-7aeb47c0.jpg",
+    "04-64e5a64c.jpg",
+    "05-12cc624c.jpg",
+    "06-b7a99e39.jpg",
+    "07-a89864fb.jpg",
+    "08-bebc1d1f.jpg"
    ],
    "wp": "—"
   }
