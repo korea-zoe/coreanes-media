@@ -1,48 +1,16 @@
 {
- "at": "2026-12-16T01:06:45+00:00",
+ "at": "2026-12-17T01:06:46+00:00",
  "apply": true,
  "days": 30,
- "last_ready": "2027-01-14",
+ "last_ready": "2027-01-15",
  "rows": [
-  {
-   "date": "2026-12-15",
-   "slot": "am",
-   "label": "Palavras 31 부엌 1/2",
-   "key": "palavras_031",
-   "at": "2026-12-15T15:30:00Z",
-   "status": "지남"
-  },
-  {
-   "date": "2026-12-15",
-   "slot": "pm",
-   "label": "Palavras 31 부엌 2/2",
-   "key": "palavras_031_2",
-   "at": "2026-12-16T00:00:00Z",
-   "status": "지남"
-  },
   {
    "date": "2026-12-16",
    "slot": "am",
    "label": "Palavras 32 아침밥 1/2",
    "key": "palavras_032",
    "at": "2026-12-16T15:30:00Z",
-   "status": "error",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-f812bee4.jpg",
-    "02-27c0a365.jpg",
-    "03-b811c5c0.jpg",
-    "04-1ef51a51.jpg",
-    "05-ea8579f4.jpg",
-    "06-00d2f8d2.jpg",
-    "07-5f30bb9d.jpg",
-    "08-788362dc.jpg"
-   ],
-   "fp_same": true,
-   "missing": [
-    "AttributeError: 'dict' object has no attribute 'replace'"
-   ]
+   "status": "지남"
   },
   {
    "date": "2026-12-16",
@@ -50,21 +18,7 @@
    "label": "Palavras 32 아침밥 2/2",
    "key": "palavras_032_2",
    "at": "2026-12-17T00:00:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-2303d09e.jpg",
-    "02-baf7119f.jpg",
-    "03-465043c4.jpg",
-    "04-260a0879.jpg",
-    "05-28e889c0.jpg",
-    "06-01469ceb.jpg",
-    "07-f16cf235.jpg",
-    "08-694f47aa.jpg"
-   ],
-   "fp_same": true,
-   "wp": "—"
+   "status": "지남"
   },
   {
    "date": "2026-12-17",
@@ -1305,8 +1259,8 @@
    "key": "palavras_055",
    "at": "2027-01-14T15:30:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-41f0c390.jpg",
     "02-99c695f0.jpg",
@@ -1317,6 +1271,7 @@
     "07-eb59671d.jpg",
     "08-08f1e2ab.jpg"
    ],
+   "fp_same": true,
    "wp": 4296
   },
   {
@@ -1326,8 +1281,8 @@
    "key": "palavras_055_2",
    "at": "2027-01-15T00:00:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-6833418a.jpg",
     "02-d4ce397a.jpg",
@@ -1337,6 +1292,49 @@
     "06-40021547.jpg",
     "07-cfa9b8c7.jpg",
     "08-051ddba2.jpg"
+   ],
+   "fp_same": true,
+   "wp": "—"
+  },
+  {
+   "date": "2027-01-15",
+   "slot": "am",
+   "label": "Palavras 117 여름 1/2",
+   "key": "palavras_117",
+   "at": "2027-01-15T15:30:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-818918ee.jpg",
+    "02-0a06557c.jpg",
+    "03-0754da59.jpg",
+    "04-f005eff9.jpg",
+    "05-75e9bfee.jpg",
+    "06-7f316033.jpg",
+    "07-bc267763.jpg",
+    "08-31e934d4.jpg"
+   ],
+   "wp": 4329
+  },
+  {
+   "date": "2027-01-15",
+   "slot": "pm",
+   "label": "Palavras 117 여름 2/2",
+   "key": "palavras_117_2",
+   "at": "2027-01-16T00:00:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-ea9395f3.jpg",
+    "02-3c31ecdc.jpg",
+    "03-65bedc88.jpg",
+    "04-ce1ee126.jpg",
+    "05-fe2e1255.jpg",
+    "06-34f15aee.jpg",
+    "07-73c6ac4f.jpg",
+    "08-4bd7fe5c.jpg"
    ],
    "wp": "—"
   }
