@@ -1,46 +1,16 @@
 {
- "at": "2026-12-19T01:06:37+00:00",
+ "at": "2026-12-20T01:06:31+00:00",
  "apply": true,
  "days": 30,
- "last_ready": "2027-01-17",
+ "last_ready": "2027-01-18",
  "rows": [
-  {
-   "date": "2026-12-18",
-   "slot": "am",
-   "label": "Palavras 34 식기 1/2",
-   "key": "palavras_034",
-   "at": "2026-12-18T15:30:00Z",
-   "status": "지남"
-  },
-  {
-   "date": "2026-12-18",
-   "slot": "pm",
-   "label": "Palavras 34 식기 2/2",
-   "key": "palavras_034_2",
-   "at": "2026-12-19T00:00:00Z",
-   "status": "지남"
-  },
   {
    "date": "2026-12-19",
    "slot": "am",
    "label": "Palavras 35 해산물 1/2",
    "key": "palavras_035",
    "at": "2026-12-19T15:30:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-7340d472.jpg",
-    "02-1a7afee8.jpg",
-    "03-351117b1.jpg",
-    "04-a2c6b3ab.jpg",
-    "05-c9274b8f.jpg",
-    "06-8edd991e.jpg",
-    "07-f2cd0251.jpg",
-    "08-945477be.jpg"
-   ],
-   "fp_same": true,
-   "wp": 3570
+   "status": "지남"
   },
   {
    "date": "2026-12-19",
@@ -48,21 +18,7 @@
    "label": "Palavras 35 해산물 2/2",
    "key": "palavras_035_2",
    "at": "2026-12-20T00:00:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-16170214.jpg",
-    "02-5b640c30.jpg",
-    "03-5a5d7047.jpg",
-    "04-23b054a4.jpg",
-    "05-4187062d.jpg",
-    "06-80ce1d77.jpg",
-    "07-2dd8aa9f.jpg",
-    "08-8efd06ea.jpg"
-   ],
-   "fp_same": true,
-   "wp": "—"
+   "status": "지남"
   },
   {
    "date": "2026-12-20",
@@ -1303,8 +1259,8 @@
    "key": "palavras_rev10",
    "at": "2027-01-17T15:30:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-921a107a.jpg",
     "02-1122912d.jpg",
@@ -1315,6 +1271,7 @@
     "07-0b50dbd6.jpg",
     "08-a0ea2a0d.jpg"
    ],
+   "fp_same": true,
    "wp": "—"
   },
   {
@@ -1324,8 +1281,8 @@
    "key": "palavras_rev10_2",
    "at": "2027-01-18T00:00:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-9a976e08.jpg",
     "02-5e863f40.jpg",
@@ -1335,6 +1292,49 @@
     "06-271bbef5.jpg",
     "07-6c2268ee.jpg",
     "08-c8194df3.jpg"
+   ],
+   "fp_same": true,
+   "wp": "—"
+  },
+  {
+   "date": "2027-01-18",
+   "slot": "am",
+   "label": "Palavras 57 음악 1/2",
+   "key": "palavras_057",
+   "at": "2027-01-18T15:30:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-6d863d0f.jpg",
+    "02-17b614ce.jpg",
+    "03-4ce28037.jpg",
+    "04-24bd7a22.jpg",
+    "05-811379d0.jpg",
+    "06-d7967206.jpg",
+    "07-017fcf80.jpg",
+    "08-dc847cb2.jpg"
+   ],
+   "wp": 4395
+  },
+  {
+   "date": "2027-01-18",
+   "slot": "pm",
+   "label": "Palavras 57 음악 2/2",
+   "key": "palavras_057_2",
+   "at": "2027-01-19T00:00:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-c15f167b.jpg",
+    "02-41c10b43.jpg",
+    "03-22d50d3f.jpg",
+    "04-4be90d20.jpg",
+    "05-c9131b90.jpg",
+    "06-bc9edd44.jpg",
+    "07-5e420f09.jpg",
+    "08-9c9a86f5.jpg"
    ],
    "wp": "—"
   }
