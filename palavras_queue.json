@@ -1,46 +1,16 @@
 {
- "at": "2026-12-22T01:06:40+00:00",
+ "at": "2026-12-23T01:06:58+00:00",
  "apply": true,
  "days": 30,
- "last_ready": "2027-01-20",
+ "last_ready": "2027-01-21",
  "rows": [
-  {
-   "date": "2026-12-21",
-   "slot": "am",
-   "label": "Palavras 36 음료 1/2",
-   "key": "palavras_036",
-   "at": "2026-12-21T15:30:00Z",
-   "status": "지남"
-  },
-  {
-   "date": "2026-12-21",
-   "slot": "pm",
-   "label": "Palavras 36 음료 2/2",
-   "key": "palavras_036_2",
-   "at": "2026-12-22T00:00:00Z",
-   "status": "지남"
-  },
   {
    "date": "2026-12-22",
    "slot": "am",
    "label": "Palavras 37 한식 1/2",
    "key": "palavras_037",
    "at": "2026-12-22T15:30:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-140281ac.jpg",
-    "02-b5ebf1d3.jpg",
-    "03-d92cfc9c.jpg",
-    "04-bf66804a.jpg",
-    "05-6784a0c4.jpg",
-    "06-f440bf4f.jpg",
-    "07-9578ce52.jpg",
-    "08-540bf171.jpg"
-   ],
-   "fp_same": true,
-   "wp": 3636
+   "status": "지남"
   },
   {
    "date": "2026-12-22",
@@ -48,21 +18,7 @@
    "label": "Palavras 37 한식 2/2",
    "key": "palavras_037_2",
    "at": "2026-12-23T00:00:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-d051e787.jpg",
-    "02-14f5ca8e.jpg",
-    "03-b1fd4cc3.jpg",
-    "04-2cd4ae19.jpg",
-    "05-7d3787b9.jpg",
-    "06-f6d952d6.jpg",
-    "07-f6fd046e.jpg",
-    "08-6a7e89f3.jpg"
-   ],
-   "fp_same": true,
-   "wp": "—"
+   "status": "지남"
   },
   {
    "date": "2026-12-23",
@@ -1303,8 +1259,8 @@
    "key": "palavras_059",
    "at": "2027-01-20T15:30:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-eb3f1fcb.jpg",
     "02-5e5c59f5.jpg",
@@ -1315,6 +1271,7 @@
     "07-357f669d.jpg",
     "08-9e65d48f.jpg"
    ],
+   "fp_same": true,
    "wp": 4461
   },
   {
@@ -1324,8 +1281,8 @@
    "key": "palavras_059_2",
    "at": "2027-01-21T00:00:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-edc016c8.jpg",
     "02-e11b8163.jpg",
@@ -1335,6 +1292,49 @@
     "06-f6dbaa41.jpg",
     "07-4897e62f.jpg",
     "08-4459c0e8.jpg"
+   ],
+   "fp_same": true,
+   "wp": "—"
+  },
+  {
+   "date": "2027-01-21",
+   "slot": "am",
+   "label": "Palavras 60 축구 1/2",
+   "key": "palavras_060",
+   "at": "2027-01-21T15:30:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-1fc93471.jpg",
+    "02-045f43ff.jpg",
+    "03-eb991565.jpg",
+    "04-02984db8.jpg",
+    "05-a2139dca.jpg",
+    "06-7ca01b19.jpg",
+    "07-3c916d11.jpg",
+    "08-1a573382.jpg"
+   ],
+   "wp": 4494
+  },
+  {
+   "date": "2027-01-21",
+   "slot": "pm",
+   "label": "Palavras 60 축구 2/2",
+   "key": "palavras_060_2",
+   "at": "2027-01-22T00:00:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-540d4838.jpg",
+    "02-680c839c.jpg",
+    "03-163a47f2.jpg",
+    "04-d6424172.jpg",
+    "05-461bf776.jpg",
+    "06-3e4d9b72.jpg",
+    "07-cf91ed3a.jpg",
+    "08-f79bef20.jpg"
    ],
    "wp": "—"
   }
