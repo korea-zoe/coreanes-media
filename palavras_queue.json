@@ -1,46 +1,16 @@
 {
- "at": "2026-12-26T01:06:48+00:00",
+ "at": "2026-12-27T01:06:47+00:00",
  "apply": true,
  "days": 30,
- "last_ready": "2027-01-24",
+ "last_ready": "2027-01-25",
  "rows": [
-  {
-   "date": "2026-12-25",
-   "slot": "am",
-   "label": "Palavras 39 바다 동물 1/2",
-   "key": "palavras_039",
-   "at": "2026-12-25T15:30:00Z",
-   "status": "지남"
-  },
-  {
-   "date": "2026-12-25",
-   "slot": "pm",
-   "label": "Palavras 39 바다 동물 2/2",
-   "key": "palavras_039_2",
-   "at": "2026-12-26T00:00:00Z",
-   "status": "지남"
-  },
   {
    "date": "2026-12-26",
    "slot": "am",
    "label": "Palavras 41 농장 동물 1/2",
    "key": "palavras_041",
    "at": "2026-12-26T15:30:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-84fad6e8.jpg",
-    "02-49b39fef.jpg",
-    "03-506a16f7.jpg",
-    "04-768e5e19.jpg",
-    "05-305938ee.jpg",
-    "06-169a192c.jpg",
-    "07-1e74f27b.jpg",
-    "08-0d6b7976.jpg"
-   ],
-   "fp_same": true,
-   "wp": 3768
+   "status": "지남"
   },
   {
    "date": "2026-12-26",
@@ -48,21 +18,7 @@
    "label": "Palavras 41 농장 동물 2/2",
    "key": "palavras_041_2",
    "at": "2026-12-27T00:00:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-bd0cd02d.jpg",
-    "02-4adf71fa.jpg",
-    "03-dbec5d62.jpg",
-    "04-c7068a71.jpg",
-    "05-85eac0da.jpg",
-    "06-361351b5.jpg",
-    "07-dd3e2fe8.jpg",
-    "08-63688da5.jpg"
-   ],
-   "fp_same": true,
-   "wp": "—"
+   "status": "지남"
   },
   {
    "date": "2026-12-27",
@@ -1303,8 +1259,8 @@
    "key": "palavras_rev11",
    "at": "2027-01-24T15:30:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-6cfe73f6.jpg",
     "02-c30f49e0.jpg",
@@ -1315,6 +1271,7 @@
     "07-a5b806b1.jpg",
     "08-1c10ecab.jpg"
    ],
+   "fp_same": true,
    "wp": "—"
   },
   {
@@ -1324,8 +1281,8 @@
    "key": "palavras_rev11_2",
    "at": "2027-01-25T00:00:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-dd015081.jpg",
     "02-b11abf1d.jpg",
@@ -1335,6 +1292,49 @@
     "06-f119fe09.jpg",
     "07-c2be2db8.jpg",
     "08-8debf854.jpg"
+   ],
+   "fp_same": true,
+   "wp": "—"
+  },
+  {
+   "date": "2027-01-25",
+   "slot": "am",
+   "label": "Palavras 63 야생 동물 1/2",
+   "key": "palavras_063",
+   "at": "2027-01-25T15:30:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-dfc3a9c9.jpg",
+    "02-5dd7b22d.jpg",
+    "03-c408f130.jpg",
+    "04-ce759be2.jpg",
+    "05-c75479c0.jpg",
+    "06-0d13f465.jpg",
+    "07-2a3664a3.jpg",
+    "08-b2d40392.jpg"
+   ],
+   "wp": 4593
+  },
+  {
+   "date": "2027-01-25",
+   "slot": "pm",
+   "label": "Palavras 63 야생 동물 2/2",
+   "key": "palavras_063_2",
+   "at": "2027-01-26T00:00:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-2df37204.jpg",
+    "02-52295e2c.jpg",
+    "03-cce2705f.jpg",
+    "04-5977c289.jpg",
+    "05-3d6c2f28.jpg",
+    "06-e8a9ff70.jpg",
+    "07-b4a4e42a.jpg",
+    "08-2082ad9c.jpg"
    ],
    "wp": "—"
   }
