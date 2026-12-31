@@ -1,46 +1,16 @@
 {
- "at": "2026-12-30T01:06:49+00:00",
+ "at": "2026-12-31T01:07:52+00:00",
  "apply": true,
  "days": 30,
- "last_ready": "2027-01-28",
+ "last_ready": "2027-01-29",
  "rows": [
-  {
-   "date": "2026-12-29",
-   "slot": "am",
-   "label": "Palavras 42 곤충 1/2",
-   "key": "palavras_042",
-   "at": "2026-12-29T15:30:00Z",
-   "status": "지남"
-  },
-  {
-   "date": "2026-12-29",
-   "slot": "pm",
-   "label": "Palavras 42 곤충 2/2",
-   "key": "palavras_042_2",
-   "at": "2026-12-30T00:00:00Z",
-   "status": "지남"
-  },
   {
    "date": "2026-12-30",
    "slot": "am",
    "label": "Palavras 43 식물 1/2",
    "key": "palavras_043",
    "at": "2026-12-30T15:30:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-5f998264.jpg",
-    "02-ab241d3e.jpg",
-    "03-2d9203c8.jpg",
-    "04-0a9f2f0d.jpg",
-    "05-2f80abe8.jpg",
-    "06-f9da1f8f.jpg",
-    "07-eebf1c60.jpg",
-    "08-5634a7ef.jpg"
-   ],
-   "fp_same": true,
-   "wp": 3867
+   "status": "지남"
   },
   {
    "date": "2026-12-30",
@@ -48,21 +18,7 @@
    "label": "Palavras 43 식물 2/2",
    "key": "palavras_043_2",
    "at": "2026-12-31T00:00:00Z",
-   "status": "ready",
-   "pages": "그대로",
-   "new_jpg": 0,
-   "cards": [
-    "01-ac86e70a.jpg",
-    "02-44c2cefd.jpg",
-    "03-a98ae198.jpg",
-    "04-1ddedc3f.jpg",
-    "05-d7d04a36.jpg",
-    "06-38766223.jpg",
-    "07-156b010a.jpg",
-    "08-a6e3d296.jpg"
-   ],
-   "fp_same": true,
-   "wp": "—"
+   "status": "지남"
   },
   {
    "date": "2026-12-31",
@@ -1303,8 +1259,8 @@
    "key": "palavras_066",
    "at": "2027-01-28T15:30:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-4a5c35f9.jpg",
     "02-9a586b68.jpg",
@@ -1315,6 +1271,7 @@
     "07-f13d4eeb.jpg",
     "08-c9dcde3c.jpg"
    ],
+   "fp_same": true,
    "wp": 4692
   },
   {
@@ -1324,8 +1281,8 @@
    "key": "palavras_066_2",
    "at": "2027-01-29T00:00:00Z",
    "status": "ready",
-   "pages": "바뀜",
-   "new_jpg": 8,
+   "pages": "그대로",
+   "new_jpg": 0,
    "cards": [
     "01-230e2eee.jpg",
     "02-bec105da.jpg",
@@ -1335,6 +1292,49 @@
     "06-6215d3df.jpg",
     "07-2f49ac46.jpg",
     "08-47822ba5.jpg"
+   ],
+   "fp_same": true,
+   "wp": "—"
+  },
+  {
+   "date": "2027-01-29",
+   "slot": "am",
+   "label": "Palavras 67 색깔 1/2",
+   "key": "palavras_067",
+   "at": "2027-01-29T15:30:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-6d34716c.jpg",
+    "02-1de27146.jpg",
+    "03-65cde548.jpg",
+    "04-e96f58fc.jpg",
+    "05-919b9fef.jpg",
+    "06-290a3785.jpg",
+    "07-3824ca64.jpg",
+    "08-f357f974.jpg"
+   ],
+   "wp": 4725
+  },
+  {
+   "date": "2027-01-29",
+   "slot": "pm",
+   "label": "Palavras 67 색깔 2/2",
+   "key": "palavras_067_2",
+   "at": "2027-01-30T00:00:00Z",
+   "status": "ready",
+   "pages": "바뀜",
+   "new_jpg": 8,
+   "cards": [
+    "01-a77687b8.jpg",
+    "02-2c217afc.jpg",
+    "03-86e4296d.jpg",
+    "04-a61fac30.jpg",
+    "05-faa003cd.jpg",
+    "06-6f546c5c.jpg",
+    "07-04ecbfd4.jpg",
+    "08-4cfbe724.jpg"
    ],
    "wp": "—"
   }
